@@ -1,13 +1,5 @@
 pandas
-matplotlib.pyplot
-sklearn.model_selection (train_test_split,RepeatedStratifiedKFold,cross_val_score)
-sklearn.preprocessing (StandardScaler)
+matplotlib
+scikit-learn
 joblib
-sklearn.metrics (accuracy_score)
-sklearn.model_selection (GridSearchCV)
-imblearn.over_sampling (SMOTE)
-sklearn.linear_model (LogisticRegression)
-sklearn.neighbors (KNeighborsClassifier)
-sklearn.svm (SVC)
-sklearn.tree(DecisionTreeClassifier)
-sklearn.ensemble(RandomForestClassifier)
+imbalanced-learn
