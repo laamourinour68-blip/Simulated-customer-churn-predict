@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#my secret files
+data/
+*.csv
+*.xlsx
+#pkl files
+*.pkl
