@@ -52,4 +52,4 @@ your monthly charges , number of tickets and your type of contract than returnin
   <li>Random Forest Classifier = it scores 0.7568286099865047 (it was the best one)</li>
 </ul>
 <h3>The results:</h3>
-<p>I used streamlit to show the results. It's the first project for me I hope I did well.</p>
+<p>I used streamlit to show the results.</p>
